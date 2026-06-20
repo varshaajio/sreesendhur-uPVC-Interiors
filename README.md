@@ -55,7 +55,10 @@ The website promotes the company's complete interior solutions and UPVC offering
 | Category | Technologies |
 |-----------|--------------|
 | CMS | WordPress |
-| Page Builder | Elementor |
+| Theme | PopularFX |
+| Page Builder | PageLayer |
+| Premium Plugin | Pagelayer Pro |
+| Database | MySQL |
 | Frontend | HTML5, CSS3, JavaScript |
 | Styling | Custom CSS |
 | SEO | SiteSEO |
@@ -153,6 +156,83 @@ This project involves complete WordPress website development, including:
 - SEO Configuration
 - Performance Optimization
 - Deployment and Maintenance
+
+---
+
+## 🔄 Restoration Guide
+
+### 1. Install WordPress
+
+Set up a fresh WordPress installation on your hosting server.
+
+### 2. Import Database
+
+Import the SQL backup:
+
+```text
+database_backup/sreesendhur_com.sql
+```
+
+using:
+
+- phpMyAdmin
+- MySQL Workbench
+- WP-CLI
+
+### 3. Restore Theme
+
+Copy:
+
+```text
+themes/popularfx
+```
+
+to:
+
+```text
+wp-content/themes/
+```
+
+### 4. Restore Plugins
+
+Copy:
+
+```text
+plugins/pagelayer
+plugins/pagelayer-pro
+```
+
+to:
+
+```text
+wp-content/plugins/
+```
+
+### 5. Activate Components
+
+From the WordPress Admin Dashboard:
+
+- Activate PopularFX Theme
+- Activate Pagelayer
+- Activate Pagelayer Pro
+
+### 6. Update Configuration
+
+Update:
+
+- Site URL
+- Database Credentials
+- Permalinks
+- Plugin License Keys (if applicable)
+
+---
+
+## ⚠️ Notes
+
+- Media uploads are not included in this repository.
+- WordPress core files are excluded.
+- Sensitive configuration files such as `wp-config.php` are intentionally omitted.
+- This repository is intended for backup, maintenance, and development purposes.
 
 ---
 
